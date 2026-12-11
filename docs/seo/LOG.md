@@ -2,6 +2,23 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-11 (nightly sprint, day 8 of 45)
+
+Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 11): last 7 days 4 clicks, 1.64K impressions, CTR 0.2%, average position 58.8; last 28 days 8 clicks, 4.82K impressions, CTR 0.2%, average position 62.4. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" GSC 7d 53.5 (national). Tier B (GSC 7d average position): granby roofing 15.1, grand lake roofing 22.3, winter park roofing 36.4, forensic roof inspection 27.0 (4 impressions), impact resistant roof discount form 17.0 (2 impressions). Tier C roofing company 16.7.
+
+Changes
+
+1. Internal links to the mountain town pages. Before this change no service page or guide linked to any Grand County town page in its body; the 15 body links to /roofing/granby, /roofing/grand-lake and /roofing/winter-park all came from the home page, the FAQ, the service areas hub and the other mountain town pages. Town names the copy already used are now links: standing seam metal roofing (Breckenridge, Winter Park, Grand Lake), roof coatings (Winter Park, Steamboat), storm damage roofing (Estes Park, Winter Park, Breckenridge), the wildfire materials guide (Grand Lake) and the snow load guide (Winter Park). No wording changed. Evidence: Tier B "grand lake roofing" 22.3 and "winter park roofing" 36.4 (GSC 7d).
+2. Home page "How It Works" step 3 now reads "Itemized estimate: materials, quantities, and schedule, free for a new roof or roof replacement." (was "Free itemized estimate: ..."). Standing rule: quotes are free only for a new roof or roof replacement; the old line could be read as a free estimate on any job. The free estimate page already states this scope.
+
+Not changed: Granby is not named in any service page or guide, so there is no existing text to link; a link would need a new true statement about Granby.
+
+Next 3 candidates
+
+1. Granby: "granby roofing" 45 impressions at 14.1 (28d); a sourced Granby fact in a mountain guide would give the page its first contextual link.
+2. Wellington: "roof inspection wellington" 49 impressions at 37.7 (28d) on /roofing/wellington, whose title and h1 already target it; check the rest of the page against the query before changing it.
+3. Loveland: "roofing loveland" 13 impressions at 80.2 (7d); the home page and /roofing/loveland still split the Loveland searches.
+
 ## 2026-12-07 (nightly sprint, day 4 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, last 7 days, data to Dec 5): 1 click, 1.52K impressions, CTR 0.1%, average position 62.7. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links. Tier B (GSC 7d average position): granby roofing 15.9, grand lake roofing 24.3, forensic roof inspection 40.0, winter park roofing 38.2, impact resistant roof discount form (no 7d impressions). Tier C roofing company 21.2. Brand "standard roofing company" GSC 7d average 62.3 (national; live Colorado check was 1 on Dec 6).
