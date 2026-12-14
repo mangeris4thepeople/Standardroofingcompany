@@ -2,6 +2,22 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-14 (nightly sprint, day 11 of 45)
+
+Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 14, data to Dec 12): last 7 days 4 clicks, 1.71K impressions, CTR 0.2%, average position 56.1; last 28 days 8 clicks, 5.31K impressions, CTR 0.2%, average position 61.5. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" GSC 7d 39.3 (national; live Colorado checks Dec 13: Google 1, Bing 1). Tier B (GSC 7d average position): granby roofing 12.4, impact resistant roof discount form 19.2 (5 impressions), grand lake roofing 22.3, forensic roof inspection 23.0 (4 impressions), winter park roofing 28.1. Tier C roofing company 16.9.
+
+Change
+
+1. Free estimate wording on repair pages (standing rule: quotes are free only for a new roof or roof replacement). Meta descriptions that ended "Get a free estimate." on pages about repair or inspection now end with what the page delivers instead: /services/roof-repair ("with a written price and photo proof"), /services/hail-damage-roof-repair ("and a written scope you keep"), /services/storm-damage-roofing ("claim documentation with photos") and /blog/signs-you-need-a-roof-inspection-before-selling-your-home ("how roof age affects buyers and insurance"). The roof repair cost section said "request a free estimate and you get the number in writing" for repairs; it now links to /contact ("contact us and you get the number in writing"). Each new description is 110 to 155 characters. No new factual claims: each page already describes the written price, scope or photos.
+
+Not changed: the site-wide "Get a free estimate" buttons link to /free-roof-estimate, which states the estimate covers a new roof or roof replacement. Granby: the Town of Granby code moved to eCode360 (https://ecode360.com/GR4807), which could not be read tonight, so no Granby fact was added.
+
+Next 3 candidates
+
+1. Granby: "granby roofing" 16 impressions at 12.4 (7d); read the Town of Granby building code on eCode360 for a sourced fact (adopted code, snow load) to add to the Granby page or the snow load guide.
+2. Wellington: "roof inspection wellington" 22 impressions at 27.3 and "metal roofing wellington" 10 at 29.5 (7d) on /roofing/wellington.
+3. Remaining "Get a free estimate." description endings on service pages that cover repair as well as replacement (slate, tile, coatings): review against the free estimate rule.
+
 ## 2026-12-11 (nightly sprint, day 8 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 11): last 7 days 4 clicks, 1.64K impressions, CTR 0.2%, average position 58.8; last 28 days 8 clicks, 4.82K impressions, CTR 0.2%, average position 62.4. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" GSC 7d 53.5 (national). Tier B (GSC 7d average position): granby roofing 15.1, grand lake roofing 22.3, winter park roofing 36.4, forensic roof inspection 27.0 (4 impressions), impact resistant roof discount form 17.0 (2 impressions). Tier C roofing company 16.7.
