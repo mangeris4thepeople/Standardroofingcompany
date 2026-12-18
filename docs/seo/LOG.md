@@ -11,7 +11,7 @@ Changes
 1. /roofing/granby: the snow section and a new FAQ "What does the Granby building code require on a new roof?" (also in FAQPage JSON-LD) state the Town of Granby amendments to the 2021 International Residential Code: a self-adhered ice barrier in place of normal underlayment on every sloped roof of a habitable building, from the eaves to a point 6 feet inside the exterior wall line and 24 inches from the center line of every valley (R905.1.1); roofs designed so accumulated snow does not shed above or in front of gas or electric meters (R905.1.2); metal roofs designed so snow does not shed onto building exits, sidewalks, streets or alleys (R905.10.5.1); a change to a different roofing material may require an evaluation by a licensed Colorado engineer (Table R301.2). Evidence: "granby roofing" 19 impressions at 10.8 (7d), one step off page one (previous log candidate 1).
 2. /blog/mountain-home-roofing-snow-load-ice-dams-8000-feet: the ice barrier section now names the Granby ice barrier rule and links to /roofing/granby, the first contextual link to the Granby page from a guide.
 
-Source (Town of Granby Municipal Code Chapter 15.05, sections 15.05.050 International Residential Code, read Dec 18): https://ecode360.com/48018308
+Source (Town of Granby Municipal Code Chapter 15.05, section 15.05.050 International Residential Code, read Dec 18): https://ecode360.com/48018308
 
 Not changed: Grand Lake. A Grand County roofing guidelines sheet on the Town of Grand Lake site (https://www.townofgrandlake.com/sites/default/files/fileattachments/community_development/page/2416/gc-gl_roofing_application.pdf) carries no date, so none of its numbers were published.
 
