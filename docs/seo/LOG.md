@@ -2,6 +2,25 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-18 (nightly sprint, day 15 of 45)
+
+Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 18): last 7 days 4 clicks, 1.65K impressions, CTR 0.2%, average position 54.8; last 28 days 12 clicks, 5.71K impressions, CTR 0.2%, average position 60.5. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" Google 1 and Bing 1 (live checks in Doug's Chrome), GSC 7d 4.3. Tier B (GSC 7d average position): granby roofing 10.8 (19 impressions), grand lake roofing 17.8, impact resistant roof discount form 19.0 (4 impressions), forensic roof inspection 25.5 (2 impressions), winter park roofing 38.7 ("winter park roofing company" 20.5, 13). Bing live (Doug's Chrome, Loveland location): granby roofing 1; the other four not in the top 10. Tier C roofing company 15.4.
+
+Changes
+
+1. /roofing/granby: the snow section and a new FAQ "What does the Granby building code require on a new roof?" (also in FAQPage JSON-LD) state the Town of Granby amendments to the 2021 International Residential Code: a self-adhered ice barrier in place of normal underlayment on every sloped roof of a habitable building, from the eaves to a point 6 feet inside the exterior wall line and 24 inches from the center line of every valley (R905.1.1); roofs designed so accumulated snow does not shed above or in front of gas or electric meters (R905.1.2); metal roofs designed so snow does not shed onto building exits, sidewalks, streets or alleys (R905.10.5.1); a change to a different roofing material may require an evaluation by a licensed Colorado engineer (Table R301.2). Evidence: "granby roofing" 19 impressions at 10.8 (7d), one step off page one (previous log candidate 1).
+2. /blog/mountain-home-roofing-snow-load-ice-dams-8000-feet: the ice barrier section now names the Granby ice barrier rule and links to /roofing/granby, the first contextual link to the Granby page from a guide.
+
+Source (Town of Granby Municipal Code Chapter 15.05, sections 15.05.050 International Residential Code, read Dec 18): https://ecode360.com/48018308
+
+Not changed: Grand Lake. A Grand County roofing guidelines sheet on the Town of Grand Lake site (https://www.townofgrandlake.com/sites/default/files/fileattachments/community_development/page/2416/gc-gl_roofing_application.pdf) carries no date, so none of its numbers were published.
+
+Next 3 candidates
+
+1. Grand Lake: "grand lake roofing" 16 impressions at 17.8 (7d); confirm the current Grand County roofing requirements with a dated county source, then add them to /roofing/grand-lake.
+2. Winter Park: "winter park roofing company" 13 at 20.5; the Town of Winter Park code (amlegal, title 6) may carry roof rules for the Winter Park page.
+3. Wellington: "roof inspection wellington" 10 at 41.6 (7d) on /roofing/wellington.
+
 ## 2026-12-14 (nightly sprint, day 11 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 14, data to Dec 12): last 7 days 4 clicks, 1.71K impressions, CTR 0.2%, average position 56.1; last 28 days 8 clicks, 5.31K impressions, CTR 0.2%, average position 61.5. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" GSC 7d 39.3 (national; live Colorado checks Dec 13: Google 1, Bing 1). Tier B (GSC 7d average position): granby roofing 12.4, impact resistant roof discount form 19.2 (5 impressions), grand lake roofing 22.3, forensic roof inspection 23.0 (4 impressions), winter park roofing 28.1. Tier C roofing company 16.9.
