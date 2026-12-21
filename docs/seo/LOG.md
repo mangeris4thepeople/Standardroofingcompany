@@ -2,6 +2,27 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-21 (nightly sprint, day 18 of 45)
+
+Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 21, data to Dec 19): last 7 days 5 clicks, 1.54K impressions, CTR 0.3%, average position 50.9; last 28 days 13 clicks, 6.03K impressions, CTR 0.2%, average position 58.5. Vercel Web Analytics Dec 14 to 20: 28 pageviews (google.com 4, l.facebook.com 2). Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" Bing 1 (live check in Doug's Chrome), GSC 7d 32.7 (national). Tier B (GSC 7d average position): granby roofing 10.4 (17 impressions), grand lake roofing 15.9 (16), impact resistant roof discount form 14.5 (2), forensic roof inspection 28.0 (1), winter park roofing 31.5 ("winter park roofing company" 19.7, 11). Bing live: granby roofing 2; the other four not in the top 10. Tier C roofing company 16.4.
+
+Changes
+
+1. Free estimate rule (quotes are free only for a new roof or roof replacement). Four town pages offered a free estimate on any job: /roofing/fort-collins and /roofing/longmont ("Every job gets a free, written, itemized estimate") and /roofing/estes-park ("Every job gets a free written itemized estimate") now say "Every new roof or roof replacement gets ..."; /roofing/winter-park ("For a replacement or leak repair, start with a free estimate") now reads "For a new roof or a roof replacement, start with a free estimate; a leak repair comes with a written price." (the roof repair page already promises a written price).
+2. /roofing/winter-park: the snow section claimed sliding snow "has crushed railings and cars in this town" and that snow dumping on a neighbor's lot is a code problem, neither sourced. It now says sliding snow off a steep metal roof can crush railings and cars, and states the Town of Winter Park amendments to the 2021 IRC: roofs must keep accumulated snow from shedding above or in front of gas or electric meters (R905.1.3), and metal roofs from shedding onto building exits, sidewalks, streets, and alleys (R905.10.5.1). New FAQ "What does the Winter Park building code require on a new roof?" (also in FAQPage JSON-LD): self-adhered ice barrier in place of normal underlayment on sloped roofs, from the eaves to 6 feet inside the exterior wall line and 24 inches from valley center lines on habitable buildings (R905.1.2); snow guards fastened to framing or solid blocking or per the manufacturer, first row no more than 24 inches from the eave (R905.4.7); a change to a roofing material that is not like the existing one may require a licensed Colorado engineer's evaluation (Table R301.2). Evidence: "winter park roofing company" 11 impressions at 19.7 (7d), previous log candidate 2.
+
+Sources (read Dec 21 in Doug's Chrome; American Legal code library, Winter Park code current through 2026 S-18):
+- Section 6-1-1, 2021 IRC adopted (Ord. 507, Series of 2017; amd. Ord. 612, Series of 2023; Ord. 619, Series of 2024): https://codelibrary.amlegal.com/codes/winterparkco/latest/winterpark_co/0-0-0-2250
+- Section 6-1-3, IRC amendments (Ord. 507, Series of 2017; amd. Ord. 612, Series of 2023): https://codelibrary.amlegal.com/codes/winterparkco/latest/winterpark_co/0-0-0-2509
+
+Not changed: Grand Lake. The Town's Community Development page confirms permits go through the Grand County Building Department online, which the page already says; no dated roofing requirement was found.
+
+Next 3 candidates
+
+1. Grand Lake: "grand lake roofing" 16 impressions at 15.9 (7d); look for Grand County Building Department roofing requirements with a date.
+2. Granby: 10.4 on Google and 2 on Bing; one step from Tier B page one on both engines, so watch after the Dec 18 code facts are recrawled.
+3. Erie: "storm damage roofing in erie co" 13 impressions at 13.8 (7d) has no town page; confirm whether Erie is a service area Doug wants before any page.
+
 ## 2026-12-18 (nightly sprint, day 15 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 18): last 7 days 4 clicks, 1.65K impressions, CTR 0.2%, average position 54.8; last 28 days 12 clicks, 5.71K impressions, CTR 0.2%, average position 60.5. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" Google 1 and Bing 1 (live checks in Doug's Chrome), GSC 7d 4.3. Tier B (GSC 7d average position): granby roofing 10.8 (19 impressions), grand lake roofing 17.8, impact resistant roof discount form 19.0 (4 impressions), forensic roof inspection 25.5 (2 impressions), winter park roofing 38.7 ("winter park roofing company" 20.5, 13). Bing live (Doug's Chrome, Loveland location): granby roofing 1; the other four not in the top 10. Tier C roofing company 15.4.
