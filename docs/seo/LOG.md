@@ -2,6 +2,22 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-25 (nightly sprint, day 22 of 45)
+
+Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 25, data to Dec 23): last 7 days 1 click, 1.71K impressions, CTR 0.1%, average position 47.7; last 28 days 13 clicks, 6.41K impressions, CTR 0.2%, average position 56. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" GSC 7d 60.9 (national). Tier B (GSC 7d average position): granby roofing 9.5 (15 impressions, page one), grand lake roofing 25.9 (21), impact resistant roof discount form 14.7 (3), forensic roof inspection no 7d impressions, winter park roofing 32.6 ("winter park roofing company" 27.4, 8). Tier C roofing company 16.3 (58).
+
+Change
+
+1. Free estimate rule (quotes are free only for a new roof or roof replacement). Fifteen meta descriptions ended "Get a free estimate." on pages whose description names repair, fixes, coatings or damage checks: town pages /roofing/loveland, fort-collins, greeley, windsor, berthoud, longmont, johnstown, timnath (hail or wind repair), winter-park and steamboat-springs (ice dam fixes); service pages /services/slate-roofing, tile-roofing and cedar-shake-roofing (repair); /services/roof-coatings; and /blog/how-to-tell-if-your-roof-has-hail-damage-colorado. The thirteen repair-naming descriptions now end "Free quotes on new roofs and replacements."; the coatings page ends "survey first, written report." (the page says the findings go in a written report); the hail damage guide ends "what to photograph for your claim" (its section "What to photograph and record"). Every new description is 110 to 155 characters; npm run build and npm run check pass. Previous log candidate 3 (Dec 14).
+
+Not changed: Grand Lake. The Town of Grand Lake building permit checklist and the Grand County roofing guidelines sheet (https://www.townofgrandlake.com/sites/default/files/fileattachments/community_development/page/2416/building_permit_instructions_and_submittal_checklist.pdf) still carry no date, so none of their rules were published. Steamboat Springs ("steamboat springs roofing" 13 at 27.5): the page already covers the Routt County Class A roof rule reported by the Steamboat Pilot on Dec 13, 2023 (https://www.steamboatpilot.com/news/several-wildfire-resilient-building-codes-start-jan-1/). Commercial roofing description (TPO, EPDM, coatings) still ends "Get a free estimate."; it covers new commercial roofs as well, left for review.
+
+Next 3 candidates
+
+1. Grand Lake: "grand lake roofing" 21 impressions at 25.9 (7d); a dated Grand County Building Division source is still the blocker.
+2. Frisco: "frisco roof repair" 10 impressions at 18.6 (7d) on /roofing/frisco.
+3. Steamboat Springs: "steamboat springs roofing" 13 at 27.5; check the page's ground snow load and wind statements against Routt County and NWS primary sources.
+
 ## 2026-12-21 (nightly sprint, day 18 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 21, data to Dec 19): last 7 days 5 clicks, 1.54K impressions, CTR 0.3%, average position 50.9; last 28 days 13 clicks, 6.03K impressions, CTR 0.2%, average position 58.5. Vercel Web Analytics Dec 14 to 20: 28 pageviews (google.com 4, l.facebook.com 2). Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" Bing 1 (live check in Doug's Chrome), GSC 7d 32.7 (national). Tier B (GSC 7d average position): granby roofing 10.4 (17 impressions), grand lake roofing 15.9 (16), impact resistant roof discount form 14.5 (2), forensic roof inspection 28.0 (1), winter park roofing 31.5 ("winter park roofing company" 19.7, 11). Bing live: granby roofing 2; the other four not in the top 10. Tier C roofing company 16.4.
