@@ -108,3 +108,19 @@ Next 3 candidates
 1. Loveland: "roofing loveland" (54 impressions, 85.3), "roofer loveland" (41, 83.8), "roof repair loveland" (31, 93.6), "roof replacement loveland" (30, 93.4) all rank far below the Grand County towns; check whether the home page and /roofing/loveland split these searches.
 2. "fascia and soffit replacement loveland" (28, 67.6) has no matching page or section.
 3. Casualty: "cost of repair expert witness colorado" (45, 59.9) and "construction expert witness colorado" (28, 67.5) on the casualty pages.
+
+## 2026-12-26 (sprint day 23, extra daytime pass at Doug's request: "I need big changes everyday")
+
+Numbers (Google Search Console, URL-prefix property, 28 days to Dec 24, read 2026-12-26 in Chrome): 10 clicks, 6.53K impressions, CTR 0.2%, average position 55.8. Widened targets (Tier B+: 3 or more impressions at positions 8 to 35): 114 searches. Biggest: roofing company 164 at 17.3, roof repair 143 at 27.7, granby roofing 69 at 12.5, grand lake roofing 60 at 22.6, roofing company near me 51 at 13.7, winter park roofing 45 at 31.7, winter park roofing company 35 at 23.4, frisco roof repair 16 at 17.9.
+- "roof repair" (143 impressions) lands mostly on mountain town pages: Winter Park 32 at 29.4, Steamboat Springs 29 at 33.3, /services/roof-repair 27 at 18.9, Vail 26 at 32.1, Granby 25 at 18.3. Those town titles said only "Roofing Contractor".
+- Pages, 28 days: /roofing/loveland 1,022 impressions at 61.4; /roofing/greeley 514 at 64.8; /roofing/winter-park 377 at 24.9; /roofing/granby 163 at 25.7.
+
+Changes:
+1. Town titles where roof repair searches land: Winter Park "Winter Park Roofing, Roof Repair", Granby "Granby Roofing and Roof Repair", Vail "Vail Roofing and Roof Repair", Frisco "Frisco CO Roofing and Roof Repair" (each with the site suffix, 55 to 60 characters).
+2. Rule fix on the same pages: the Granby, Frisco and Vail descriptions ended "Get a free estimate." Free quotes cover only new roofs and replacements, and these descriptions now name roof repair, so they end "Free quotes on new roofs and replacements." like Winter Park (150 to 155 characters). No new facts.
+npm run build and npm run check pass.
+
+Next candidates:
+- Sitewide "Get a free estimate" calls to action (about 40 in content JSON) should be checked page by page so none reads as a free repair or inspection estimate.
+- Steamboat Springs: "steamboat springs roofing" 19 at 29.4 and roof repair 29 at 33.3; its title cannot hold "Roof Repair" within 60 characters, so look at its H1 and lede instead.
+- Grand Lake (60 impressions at 22.6): compare with Granby (12.5), which carries more Grand County detail.
