@@ -695,7 +695,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Estes Park, CO",
     "title": "Estes Park Roofing Contractor",
-    "description": "Estes Park roofing contractor for Class A metal and synthetic roofs built for wind, snow load, ice dams, and embers. Get a free estimate.",
+    "description": "Estes Park roofing contractor for Class A metal and synthetic roofs built for wind, snow load, ice dams, and embers. Free quotes on new roofs.",
     "keywords": [
       "estes park roofing",
       "estes park roofing contractor",
@@ -773,7 +773,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Nederland, CO",
     "title": "Nederland Roofing Contractor",
-    "description": "Nederland roofing contractor for Class A metal, synthetic shake, and ember-resistant re-roofs at 8,236 feet in Boulder County. Get a free estimate.",
+    "description": "Nederland roofing contractor for Class A metal, synthetic shake, and ember-resistant re-roofs at 8,236 feet in Boulder County. Free quotes on new roofs.",
     "keywords": [
       "nederland roofing",
       "nederland co roofing contractor",
@@ -842,7 +842,7 @@
     "permitAuthority": "Town of Winter Park Building Division",
     "wildfireInterface": true,
     "h1": "Roofing Company in Winter Park, CO",
-    "title": "Winter Park Roofing Contractor",
+    "title": "Winter Park CO Roofing Company",
     "description": "Winter Park roofer for standing seam metal, snow retention, and ice dam fixes at 9,052 feet in Grand County. Free quotes on new roofs and replacements.",
     "keywords": [
       "winter park roofing",
@@ -917,7 +917,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Granby, CO",
     "title": "Granby Roofing Contractor",
-    "description": "Granby roofing contractor for Class A metal and synthetic roofs, fire rebuilds, and ranch buildings at 7,935 feet in Grand County. Get a free estimate.",
+    "description": "Granby roofing contractor for Class A metal and synthetic roofs, fire rebuilds, and ranch buildings at 7,935 feet. Free quotes on new roofs.",
     "keywords": [
       "granby roofing",
       "granby co roofing contractor",
@@ -991,7 +991,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Grand Lake, CO",
     "title": "Grand Lake Roofing Contractor",
-    "description": "Grand Lake roofing contractor for fire-rated metal and synthetic roofs, cabin re-roofs, and snow retention at 8,369 feet. Get a free estimate.",
+    "description": "Grand Lake roofing contractor for fire-rated metal and synthetic roofs, cabin re-roofs, and snow retention at 8,369 feet. Free quotes on new roofs.",
     "keywords": [
       "grand lake roofing",
       "grand lake co roofing contractor",
@@ -1131,7 +1131,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Breckenridge, CO",
     "title": "Breckenridge Roofing Contractor",
-    "description": "Breckenridge roofing contractor for Class A metal and synthetic roofs, historic district re-roofs, and snow retention at 9,600 feet. Get a free estimate.",
+    "description": "Breckenridge roofer for Class A metal and synthetic roofs, historic district re-roofs, and snow retention at 9,600 feet. Free quotes on new roofs.",
     "keywords": [
       "breckenridge roofing",
       "breckenridge roofing contractor",
@@ -1200,8 +1200,8 @@
     "permitAuthority": "Town of Frisco Community Development Department",
     "wildfireInterface": true,
     "h1": "Roofing Company in Frisco, CO",
-    "title": "Frisco CO Roofing Contractor",
-    "description": "Frisco CO roofing contractor for standing seam metal, condo and townhome re-roofs, and Class A wildfire roofing at 9,097 feet. Get a free estimate.",
+    "title": "Frisco CO Roof Repair and Roofing",
+    "description": "Frisco CO roofing contractor for standing seam metal, condo and townhome re-roofs, and Class A wildfire roofing at 9,097 feet. Free quotes on new roofs.",
     "keywords": [
       "frisco co roofing",
       "frisco colorado roofing contractor",
@@ -1235,6 +1235,10 @@
       }
     ],
     "faq": [
+      {
+        "q": "Do you repair roofs in Frisco, or only replace them?",
+        "a": "Both. The repairs we see most in Frisco are metal roofs whose original exposed-fastener washers have given out, roof-to-wall intersections where years of ice damming have worked water into the sheathing, and 1990s shingles baked by ultraviolet at 9,000 feet. We tell you plainly whether a repair or a replacement makes more sense, and any inspection carries a cost we state before work begins."
+      },
       {
         "q": "Does a re-roof in Frisco need a permit?",
         "a": "Yes. The Town of Frisco Community Development Department requires a permit for re-roofing, and standard re-roofs can go through the Rapid Review track in the online portal with a turnaround of roughly 72 business hours. We pull the permit, schedule the underlayment and final inspections, and give the HOA or owner copies of everything."
@@ -1271,7 +1275,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Silverthorne, CO",
     "title": "Silverthorne Roofing Contractor",
-    "description": "Silverthorne roofing contractor for metal re-roofs, condo and townhome projects, and Class A wildfire roofing at 8,790 feet. Get a free estimate.",
+    "description": "Silverthorne roofing contractor for metal re-roofs, condo and townhome projects, and Class A wildfire roofing at 8,790 feet. Free quotes on new roofs.",
     "keywords": [
       "silverthorne roofing",
       "silverthorne co roofing contractor",
@@ -1341,7 +1345,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Vail, CO",
     "title": "Vail Roofing Contractor",
-    "description": "Vail roofing contractor for Design Review Board approvals, Class A standing seam metal, and 100 psf snow loads at 8,150 feet. Get a free estimate.",
+    "description": "Vail roofing contractor for Design Review Board approvals, Class A standing seam metal, and 100 psf snow loads at 8,150 feet. Free quotes on new roofs.",
     "keywords": [
       "vail roofing",
       "vail colorado roofing contractor",
@@ -1411,7 +1415,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Red Feather Lakes, CO",
     "title": "Roofing in Red Feather Lakes CO",
-    "description": "Roofing in Red Feather Lakes CO: Class A metal and synthetic cabin roofs, fire rebuilds, and Larimer County permits at 8,245 feet. Get a free estimate.",
+    "description": "Roofing in Red Feather Lakes CO: Class A metal and synthetic cabin roofs, fire rebuilds, and Larimer County permits. Free quotes on new roofs.",
     "keywords": [
       "red feather lakes roofing",
       "roofing red feather lakes co",
@@ -1477,7 +1481,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Glen Haven, CO",
     "title": "Glen Haven CO Roofing",
-    "description": "Glen Haven CO roofing for canyon cabins on the North Fork of the Big Thompson: Class A metal and synthetic roofs, county permits. Get a free estimate.",
+    "description": "Glen Haven CO roofing for canyon cabins on the North Fork of the Big Thompson: Class A metal and synthetic roofs, county permits. Free quotes on new roofs.",
     "keywords": [
       "glen haven roofing",
       "glen haven co roofing contractor",
@@ -1547,7 +1551,7 @@
     "wildfireInterface": true,
     "h1": "Roofing Company in Drake, CO",
     "title": "Drake CO Roofing Contractor",
-    "description": "Drake CO roofing contractor for Big Thompson Canyon cabins and homes along US 34: Class A metal and synthetic roofs, county permits. Get a free estimate.",
+    "description": "Drake CO roofing for Big Thompson Canyon cabins and homes along US 34: Class A metal and synthetic roofs, county permits. Free quotes on new roofs.",
     "keywords": [
       "drake co roofing",
       "drake colorado roofing contractor",

@@ -2,6 +2,30 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-27 (nightly sprint, day 24 of 45, Sunday scoreboard)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-27 in Chrome, data to Dec 25):
+- 28 days: 10 clicks, 6.65K impressions, average position 55.1 (baseline 2026-12-04: 4 clicks, 4.08K impressions).
+- 7 days: 0 clicks, 1.82K impressions, average position 48.3.
+- Tier B, 7 day average position (impressions): granby roofing 9.3 (13), impact resistant roof discount form 14.8 (5), grand lake roofing 26.4 (20), winter park roofing 34.5 (6), forensic roof inspection no 7 day row. Tier C roofing company 16.5 (57). Brand: Google live 1, Bing live 1 (GSC 7 day 65.2 on 28 national impressions).
+- Bing live checks (Doug's Chrome, can be personalized): granby roofing 2; impact resistant roof discount form, grand lake roofing, forensic roof inspection, winter park roofing not in the top 10. Bing Webmaster Tools: sitemap crawled 2026-12-25, 69 URLs, success.
+- Tier B+: 114 searches (3 or more impressions over 28 days at 8 to 35, Tier B left out); 1 averages 10 or better over 7 days.
+- Pages, 28 days: /roofing/loveland 1,049 impressions at 59.1, /roofing/greeley 557 at 63.8, /roofing/winter-park 388 at 24.6, /roofing/frisco 141 at 48.2, /services/tile-roofing and /services/commercial-roofing below 60.
+- Live sitemap crawl (69 URLs): all 200, no title, description, canonical, h1, JSON-LD or link problems.
+
+Changes
+1. Rule fix (free quotes only for new roofs and replacements): 11 mountain town descriptions ended "Get a free estimate." They now end "Free quotes on new roofs." (Estes Park, Nederland, Granby, Grand Lake, Breckenridge, Frisco, Silverthorne, Vail, Red Feather Lakes, Glen Haven, Drake; four shortened elsewhere to stay at 155 or less). Continues the 2026-12-25 change.
+2. /roofing/frisco title "Frisco CO Roof Repair and Roofing | Standard Roofing Company" and a new FAQ "Do you repair roofs in Frisco, or only replace them?" that restates the repair causes the page already describes (failed exposed-fastener washers, ice damming at roof-to-wall intersections, ultraviolet-aged 1990s shingles) and says inspections carry a cost stated before work. Evidence: frisco roof repair 17 impressions at 17.8, frisco roofer 15 at 26.3 (28 days).
+3. /roofing/winter-park title "Winter Park CO Roofing Company | Standard Roofing Company". Evidence: winter park roofing company 34 at 23.7, winter park roofing 43 at 32.4.
+4. /services/tile-roofing title "Concrete and Clay Tile Roofing CO | Standard Roofing Company" (the page covers both). Evidence: concrete tile roofing contractors 10 at 21.0.
+5. /services/commercial-roofing title "Commercial Roofing Contractor CO | Standard Roofing Company". Evidence: commercial roofing near me 31 at 14.5, commercial roofing companies near me 29 at 21.7, commercial roof contractors near me 21 at 15.9, commercial roofing company near me 18 at 12.4.
+No new factual claims; every change restates what the pages already publish.
+
+Next 3 candidates
+1. /roofing/loveland: 1,049 impressions at 59.1 over 28 days; compare its content and links with the home page for the Loveland searches.
+2. Grand Lake (Tier B, 26.4): still no dated Grand County roofing source.
+3. Steamboat Springs (179 impressions at 34.9): check statements against primary sources.
+
 ## 2026-12-25 (nightly sprint, day 22 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://standardroofingcompany.net/, read Dec 25, data to Dec 23): last 7 days 1 click, 1.71K impressions, CTR 0.1%, average position 47.7; last 28 days 13 clicks, 6.41K impressions, CTR 0.2%, average position 56. Live sitemap crawl: 69 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard roofing company" GSC 7d 60.9 (national). Tier B (GSC 7d average position): granby roofing 9.5 (15 impressions, page one), grand lake roofing 25.9 (21), impact resistant roof discount form 14.7 (3), forensic roof inspection no 7d impressions, winter park roofing 32.6 ("winter park roofing company" 27.4, 8). Tier C roofing company 16.3 (58).
