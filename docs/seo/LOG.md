@@ -2,6 +2,26 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-28 (nightly sprint, day 25 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-28 in Chrome):
+- 28 days: 10 clicks, 6.63K impressions, CTR 0.2%, average position 54.2 (baseline 2026-12-04: 4 clicks, 4.08K impressions).
+- 7 days: 0 clicks, 1.85K impressions, average position 48.4.
+- Tier B, 7 day average position (impressions): granby roofing 9.5 (13), impact resistant roof discount form 14.8 (4), grand lake roofing 27.0 (19), winter park roofing 34.5 (6), forensic roof inspection no 7 day row (28 days 32.7 on 11). Tier C roofing company 15.4 (59). Brand: Google live 1, Bing live 1.
+- Bing live checks (Doug's Chrome, can be personalized): granby roofing 2; impact resistant roof discount form, grand lake roofing, forensic roof inspection and winter park roofing not in the top 10.
+- Tier B+: 118 searches (4 new tonight); 1 averages 10 or better over 7 days. Most are "near me" searches at 13 to 20, which depend on searcher location and the unverified Google Business Profile.
+- Pages, 28 days, searches containing "roof re": /roofing/loveland 176 impressions at 69.3, /services/roof-repair 73 at 30.5, /services/roof-replacement 54 at 49.2.
+- Live sitemap crawl (69 URLs): all 200, no title, description, canonical, h1, JSON-LD or link problems.
+
+Changes (titles only, no new factual claims)
+1. /services/roof-repair title "Loveland Roof Repair Contractor | Standard Roofing Company". Evidence (28 days): roof repair 150 impressions at 26.8, residential roof repair 16 at 19.9; roof repair contractor and roofing repair contractor are Tier B+ searches.
+2. /services/roof-replacement title "Loveland Roof Replacement Company | Standard Roofing Company". Evidence: roof replacement 124 at 50.0, roof replacement company 14 at 14.9.
+
+Next 3 candidates
+1. /roofing/loveland: 176 roof repair and replacement impressions at 69.3; check its links to the two service pages.
+2. Grand Lake (Tier B, 27.0): the page is thorough; watch after recrawl.
+3. Steamboat Springs (B+): check statements against primary sources.
+
 ## 2026-12-27 (nightly sprint, day 24 of 45, Sunday scoreboard)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-27 in Chrome, data to Dec 25):
