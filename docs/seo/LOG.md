@@ -2,6 +2,37 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-29 (daytime session with Doug: Steamboat Springs and the mountain towns)
+
+Doug's instruction: every site serves Steamboat Springs and the northern Colorado mountain towns, with a page for Steamboat and each town around it, all indexed on Google and Bing.
+
+Changes
+
+1. Seven new city pages in content/cities.json: /roofing/hayden, /roofing/oak-creek, /roofing/yampa, /roofing/clark, /roofing/craig, /roofing/walden, /roofing/kremmling. Each is 600 plus words of its own copy with permit authority, snow, wind, wildfire and hail notes, HOA review, FAQs and four related services. City pages go from 22 to 29; the sitemap goes from 69 to 76 URLs.
+2. Steamboat Springs page: new closing paragraph linking all seven towns and a new FAQ on the towns around it.
+3. site.json mountain service areas, the service areas hub description, the about page list, llms.txt text, the content README count and the validator's expected city list now include the new towns.
+4. Standing rules kept: free estimates only for a new roof or roof replacement, inspections carry a fee quoted before we come out, no deductible waivers.
+
+Sources for new factual statements
+
+- Routt County Regional Building Department serves the county and its municipalities; agricultural exemption covers only buildings used solely for implements, farm products, livestock or poultry (workshops and vehicle storage are not exempt): https://extension.colostate.edu/routt/?p=317
+- Town of Hayden contracts with the Routt County Building Department: https://haydencolorado.com/?p=153
+- Routt County wildland-urban interface sections (Class A roofs, noncombustible gutters and downspouts, quarter inch vent mesh; countywide across municipal jurisdictions; residential and commercial; new work, additions, alterations, repairs, replacements): https://www.steamboatpilot.com/news/several-wildfire-resilient-building-codes-start-jan-1
+- Earlier Routt amendment ending untreated wood shingle roofs (unincorporated county, Steamboat Springs, Hayden, Yampa, Oak Creek): https://www.steamboatpilot.com/news/flammable-roofing-materials-will-soon-be-banned-throughout-routt-county/
+- Craig and Moffat County Regional Building Department at Craig City Hall, 2018 IBC and IRC, agricultural building exemption: https://moffatcounty.colorado.gov/government/departments/building-department
+- Jackson County: electrical permits through the State, plumbing by the County: https://jacksoncounty.colorado.gov/building-inspector ; Walden design snow load 52 psf: https://jacksoncounty.colorado.gov/snow-loads ; Town of Walden building department and inspector: https://townofwaldenco.com/pages/public-library
+- Town of Kremmling partners with Grand County Community Development for new construction and inspections; Town handles zoning; 2015 codes by Ordinance 709: https://townofkremmling.colorado.gov/i-want-to/apply-for-a-license-or-permit/building-permit
+- Town facts (county, incorporation dates, 2020 census, highways, elevation): Wikipedia pages for Hayden, Oak Creek, Yampa, Clark, Craig, Walden and Kremmling, Colorado; distances and Stagecoach, Steamboat Lake and Hahns Peak from https://uncovercolorado.com/towns/hayden , /oak-creek and /clark. Published elevations for Hayden differ by source (6,348 to 6,585 feet), so copy says "about 6,400 feet"; Kremmling is given as "between 7,300 and 7,400 feet" for the same reason.
+- No page claims a past project in any of these towns. Distance from Loveland is stated plainly on every page.
+- Hail: no specific storms are cited for these towns; pages say only that hail is less frequent than on the Front Range, which the Steamboat page already states.
+- East Troublesome Fire figures on the Kremmling page restate the Granby page.
+
+Next 3 candidates
+
+1. Request indexing in Google Search Console for the seven new URLs; watch "<town> roofing" impressions (Granby reached page two within weeks).
+2. Google Business Profile service areas: add the new towns (SEO_PLAYBOOK.md step 5 still lists 20).
+3. A sourced hail or wind event for Craig or Walden would let those pages carry a dated local fact.
+
 ## 2026-12-29 (nightly sprint, day 26 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-29 in Chrome, data to Dec 27):

@@ -32,7 +32,7 @@
   ],
   "serviceAreas": {
     "northernColorado": ["Loveland", "Fort Collins", "Greeley", "Windsor", "Berthoud", "Longmont", "Johnstown", "Wellington", "Timnath", "Estes Park"],
-    "mountain": ["Estes Park", "Nederland", "Winter Park", "Granby", "Grand Lake", "Steamboat Springs", "Breckenridge", "Frisco", "Silverthorne", "Vail", "Red Feather Lakes", "Glen Haven", "Drake"]
+    "mountain": ["Estes Park", "Nederland", "Winter Park", "Granby", "Grand Lake", "Kremmling", "Steamboat Springs", "Hayden", "Oak Creek", "Yampa", "Clark", "Craig", "Walden", "Breckenridge", "Frisco", "Silverthorne", "Vail", "Red Feather Lakes", "Glen Haven", "Drake"]
   },
   "nav": [
     { "label": "Services", "href": "/services" },

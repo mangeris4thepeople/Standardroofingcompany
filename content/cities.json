@@ -1091,7 +1091,7 @@
       },
       {
         "h2": "Serving Steamboat Springs from Loveland",
-        "html": "<p>Steamboat is our longest regular drive, a little over three hours by I-70 and Colorado 9 through Kremmling or by US 40 over Rabbit Ears Pass. We do not pretend otherwise. We make it work by bundling inspections, staging full replacements with on-site delivery, and keeping a crew in town through dry-in rather than commuting. The season runs roughly May through October and books up early. If you are weighing a <a href=\"/services/roof-replacement\">replacement</a>, start with a <a href=\"/free-roof-estimate\">free estimate</a>. If you need a pre-listing <a href=\"/services/roof-inspections\">inspection</a>, the cost is assessed before any work is performed. Either way, we will be straightforward about timing.</p>"
+        "html": "<p>Steamboat is our longest regular drive, a little over three hours by I-70 and Colorado 9 through Kremmling or by US 40 over Rabbit Ears Pass. We do not pretend otherwise. We make it work by bundling inspections, staging full replacements with on-site delivery, and keeping a crew in town through dry-in rather than commuting. The season runs roughly May through October and books up early. If you are weighing a <a href=\"/services/roof-replacement\">replacement</a>, start with a <a href=\"/free-roof-estimate\">free estimate</a>. If you need a pre-listing <a href=\"/services/roof-inspections\">inspection</a>, the cost is assessed before any work is performed. Either way, we will be straightforward about timing.</p><p>Steamboat is also our base for the rest of the valley. We work in <a href=\"/roofing/hayden\">Hayden</a>, <a href=\"/roofing/oak-creek\">Oak Creek</a>, <a href=\"/roofing/yampa\">Yampa</a>, <a href=\"/roofing/clark\">Clark</a>, <a href=\"/roofing/craig\">Craig</a>, <a href=\"/roofing/walden\">Walden</a>, and <a href=\"/roofing/kremmling\">Kremmling</a>, and each of those pages covers the permit office and the conditions that apply there.</p>"
       }
     ],
     "faq": [
@@ -1110,12 +1110,506 @@
       {
         "q": "Do you really travel to Steamboat from Loveland?",
         "a": "Yes, for jobs that justify mobilizing a crew: full replacements, multi-unit and HOA re-roofs, and custom homes. We stage materials in town and keep the crew there through dry-in. For a single small repair we will tell you honestly whether the trip makes sense or whether a local handyman is the better call."
+      },
+      {
+        "q": "Do you work in the towns around Steamboat Springs?",
+        "a": "Yes. We take roofing projects in Hayden, Oak Creek, Stagecoach, Yampa, Clark, and the rest of Routt County, in Craig in Moffat County, in Walden in Jackson County, and in Kremmling in Grand County. Each town has its own page with its permit office and local conditions."
       }
     ],
     "relatedServices": [
       "standing-seam-metal-roofing",
       "roof-replacement",
       "roof-repair",
+      "roof-inspections"
+    ]
+  },
+  {
+    "slug": "hayden",
+    "name": "Hayden",
+    "county": "Routt County",
+    "elevationFt": 6434,
+    "lat": 40.4955,
+    "lng": -107.2573,
+    "region": "mountain",
+    "permitAuthority": "Routt County Regional Building Department (under contract with the Town of Hayden)",
+    "wildfireInterface": true,
+    "h1": "Roofing Company in Hayden, CO",
+    "title": "Hayden CO Roofing Contractor",
+    "description": "Hayden roofing contractor for Class A metal and shingle roofs, ice dam fixes, and ranch buildings in the Yampa Valley. Free quotes on new roofs.",
+    "keywords": [
+      "hayden co roofing",
+      "hayden colorado roofing contractor",
+      "roof replacement hayden co",
+      "metal roofing hayden colorado",
+      "routt county roofer",
+      "ranch building roofing yampa valley"
+    ],
+    "lede": "Hayden is a year-round working town on the Yampa River, not a resort. Roofs here have to carry a long winter, meet Routt County fire rules, and keep a primary home insurable.",
+    "summary": "Class A metal and shingle re-roofs, ice dam fixes, and ranch and shop buildings for Hayden and the Yampa Valley west of Steamboat Springs.",
+    "sections": [
+      {
+        "h2": "Hayden roofs: a working town on the Yampa",
+        "html": "<p>Hayden sits on the Yampa River in Routt County at about 6,400 feet, on US 40 roughly 25 miles west of Steamboat Springs and 17 miles east of Craig. It was settled in the 1870s, incorporated in 1906, and built on ranching, farming, and coal, with the railroad arriving in 1913. Yampa Valley Regional Airport is just outside town. Hayden is a town of year-round homes, so the roofing questions here are about keeping a primary residence dry, warm, and insurable more than about managing a rental.</p><p>That history leaves a mixed set of roofs: older houses near Jefferson Avenue, which is US 40 through town, newer homes at the edges, and barns, shops, and equipment sheds on the ranch ground around it. Older houses are where layered asphalt shingles, tired flashing, and thin attic insulation tend to turn up together. Agricultural and shop buildings are usually exposed-fastener metal panels, and those fail first at the screws: washers dry out in high-altitude sun, fasteners back out, and the leaks follow the purlin lines. A re-skin with new panels and every fastener replaced is usually a better use of money than chasing leaks one at a time.</p>"
+      },
+      {
+        "h2": "Snow, ice dams, and the load assigned to your address",
+        "html": "<p>Hayden is lower than the Steamboat ski area and gets less snow, but it is still snow country and winter lasts. Snow that sits on a roof for months loads the structure and feeds ice dams wherever the attic runs warm. Design snow loads in Routt County are set by the building department for the location of the building, so the figure for a house in Hayden is not the figure for a house on the mountain in Steamboat. We confirm it before we specify a roof system or lay out snow retention.</p><p>Ice dams are a heat problem before they are a roofing problem. Warm air leaking into the attic melts the bottom of the snowpack, and the meltwater refreezes at the cold eave. The durable fix is air sealing and insulation at the ceiling, balanced ventilation from eave to ridge, and self-adhered ice and water membrane at the eaves and valleys under the new covering. On <a href=\"/services/standing-seam-metal-roofing\">standing seam metal</a> we lay out snow retention from the manufacturer's engineered calculator, using the actual load and pitch, and we protect every entry, walkway, and gas meter. Our guide to <a href=\"/blog/mountain-home-roofing-snow-load-ice-dams-8000-feet\">snow load and ice dams on mountain homes</a> walks through each piece.</p>"
+      },
+      {
+        "h2": "Class A roofing is the rule in Routt County",
+        "html": "<p>Routt County adopted sections of the wildland-urban interface code countywide, across all of its municipal jurisdictions. Roofs must be Class A, up from the Class B that used to be accepted. Gutters and downspouts must be noncombustible. Vents must be covered with noncombustible, corrosion-resistant mesh with openings no larger than a quarter inch. The rules cover new construction, additions, alterations, repairs, and replacements, on homes and commercial buildings alike. An earlier amendment, which named Hayden along with Steamboat Springs, Yampa, Oak Creek, and the unincorporated county, ended the installation of untreated wood shingle roofs.</p><p>In practice that means fiberglass asphalt shingles, metal, stone-coated steel, and <a href=\"/services/synthetic-roofing\">Class A synthetic shake</a> are all on the table, and natural wood shake is not. Our <a href=\"/blog/best-roofing-materials-for-wildfire-zones-colorado\">wildfire zone materials guide</a> compares them. Hail is far less frequent in the Yampa Valley than on the Front Range, though summer storms do produce it. Where a homeowner chooses asphalt, we still recommend a Class 4 impact-rated shingle, partly for the insurance credit many carriers offer.</p>"
+      },
+      {
+        "h2": "Permits, inspections, and HOA review in Hayden",
+        "html": "<p>The Town of Hayden contracts with the Routt County Building Department for its building department services, so a roofing permit for a Hayden address goes through the same department that serves Steamboat Springs and the rest of the county. Zoning questions inside town limits stay with the Town of Hayden. We pull the permit, schedule the inspections, and give you copies of everything for your records and your insurer.</p><p>If your home is in a subdivision with an HOA or recorded covenants, check the rules on roof color and material before anything is ordered. We prepare the HOA submittal with product data and color samples so the approval and the permit move together.</p>"
+      },
+      {
+        "h2": "Serving Hayden from Loveland",
+        "html": "<p>We are based in Loveland, and Hayden is a long drive: past Steamboat Springs on US 40, well over three hours each way. We do not pretend otherwise. We make it work by bundling inspections, delivering materials to the site, and keeping a crew in the valley through dry-in on a full replacement. The roofing season runs roughly May through October and fills early. If you are weighing a <a href=\"/services/roof-replacement\">roof replacement</a>, start with a <a href=\"/free-roof-estimate\">free estimate</a>. A <a href=\"/services/roof-inspections\">roof inspection</a> carries a fee that is quoted before we come out. We also work in <a href=\"/roofing/steamboat-springs\">Steamboat Springs</a> and <a href=\"/roofing/craig\">Craig</a>, on either side of you.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who issues roofing permits in Hayden?",
+        "a": "The Town of Hayden contracts with the Routt County Building Department for building permits and inspections, so a Hayden roofing permit goes through the same department that serves Steamboat Springs and the rest of Routt County. We pull the permit, schedule the inspections, and send you copies."
+      },
+      {
+        "q": "Is Class A roofing required in Hayden?",
+        "a": "Yes. Routt County adopted wildland-urban interface code sections across all of its municipal jurisdictions. They require Class A roofs, noncombustible gutters and downspouts, and vents screened with noncombustible mesh. Fiberglass asphalt shingles, metal, stone-coated steel, and Class A synthetic shake all qualify."
+      },
+      {
+        "q": "Do you re-roof barns and shops near Hayden?",
+        "a": "Yes. Exposed-fastener metal panels on agricultural and shop buildings usually fail at the screws as washers dry out. We can replace fasteners on a sound roof, but when panels are thin or rusted, a full re-skin with heavier gauge panels and new fasteners is the lasting repair."
+      },
+      {
+        "q": "Do you really travel to Hayden from Loveland?",
+        "a": "Yes, for work that justifies mobilizing a crew: full replacements, ranch and shop buildings, and multi-building jobs. We deliver materials to the site and keep the crew in the valley through dry-in. For a single small repair we will tell you plainly whether the trip makes sense."
+      }
+    ],
+    "relatedServices": [
+      "roof-replacement",
+      "metal-roofing",
+      "standing-seam-metal-roofing",
+      "roof-inspections"
+    ]
+  },
+  {
+    "slug": "oak-creek",
+    "name": "Oak Creek",
+    "county": "Routt County",
+    "elevationFt": 7428,
+    "lat": 40.2747,
+    "lng": -106.9584,
+    "region": "mountain",
+    "permitAuthority": "Routt County Regional Building Department",
+    "wildfireInterface": true,
+    "h1": "Roofing Company in Oak Creek, CO",
+    "title": "Oak Creek Roofing Contractor",
+    "description": "Oak Creek roofing contractor for re-roofs on older homes, standing seam metal, and ice dam fixes in Oak Creek and Stagecoach. Free quotes on new roofs.",
+    "keywords": [
+      "oak creek co roofing",
+      "oak creek colorado roofer",
+      "stagecoach colorado roofing",
+      "roof replacement oak creek co",
+      "metal roofing south routt",
+      "ice dam repair oak creek"
+    ],
+    "lede": "Oak Creek is a 1907 coal town at about 7,400 feet with Stagecoach Reservoir up the road. Its roofs are either old enough to need real work or new enough to be built for deep snow.",
+    "summary": "Re-roofs on older Oak Creek homes, standing seam metal and snow retention at Stagecoach, and ice dam fixes across South Routt County.",
+    "sections": [
+      {
+        "h2": "An old coal town and a newer lake community",
+        "html": "<p>Oak Creek was incorporated on December 26, 1907, as a coal mining town, and took its name from the scrub oak that grew near the original town site. It sits in South Routt County at about 7,400 feet, on Colorado 131 about 20 miles south of Steamboat Springs. Stagecoach State Park and its reservoir are about four miles away, with the unincorporated Stagecoach community around the lake.</p><p>Those two places ask different things of a roofer. In town, houses that date from the mining decades have been re-roofed more than once. Tearing one off means being ready for what is underneath: more than one layer of old roofing, board sheathing that needs solid decking over it, framing that was never sized for a modern snow load, and chimneys and plumbing vents with improvised flashing. We price a tear-off with those possibilities called out so the estimate does not change the day the old roof comes off. At Stagecoach the homes are newer and sit on larger, sloped lots, and the questions are about snow shedding, snow retention, and exposure on open ground.</p>"
+      },
+      {
+        "h2": "Roofing at 7,400 feet: load, ice, and a short season",
+        "html": "<p>Oak Creek is about 700 feet higher than downtown Steamboat Springs, and winter is long. Routt County sets design snow loads by location, so we confirm the figure for your address with the building department before choosing a system, and on an older house we look at whether the framing can carry it. A lighter covering can matter: replacing several layers of old roofing with a single metal roof takes weight off the structure.</p><p>Ice dams follow warm attics. Older houses usually have little insulation and plenty of air leaks at the ceiling, and that is the cause to fix first, along with ventilation from eave to ridge. Under the new covering we install self-adhered ice and water membrane at the eaves and valleys, and full coverage under metal on low slopes. On <a href=\"/services/standing-seam-metal-roofing\">standing seam</a> roofs we lay out snow retention above doors, decks, walkways, and meters from the manufacturer's engineered calculator. The <a href=\"/blog/mountain-home-roofing-snow-load-ice-dams-8000-feet\">snow load and ice dam guide</a> explains the details. Exterior work fits into roughly May through October, so replacements are best scheduled in spring.</p>"
+      },
+      {
+        "h2": "Fire rating, embers, and hail",
+        "html": "<p>Routt County requires Class A roofing countywide. The wildland-urban interface sections it adopted apply across all municipal jurisdictions and also require noncombustible gutters and downspouts and vents screened with noncombustible, corrosion-resistant mesh with openings of a quarter inch or less. An earlier amendment that named Oak Creek ended new untreated wood shingle roofs for new construction and roof replacements. The hillsides around town and the open slopes at Stagecoach both put homes close to wildland fuels, so ember resistance is a practical concern and not only a code line.</p><p>Metal, fiberglass asphalt shingles, stone-coated steel, and <a href=\"/services/synthetic-roofing\">synthetic shake</a> can all meet Class A; our <a href=\"/blog/best-roofing-materials-for-wildfire-zones-colorado\">wildfire materials guide</a> compares them. Large hail is uncommon in South Routt compared with the Front Range, but summer thunderstorms do bring it, and an impact-rated shingle is worth the modest premium where asphalt is the choice.</p>"
+      },
+      {
+        "h2": "Permits, inspections, and HOA review",
+        "html": "<p>Building permits and inspections for Oak Creek and Stagecoach go through the Routt County Regional Building Department, the same office that serves Steamboat Springs. Zoning questions go to the Town of Oak Creek inside town limits and to Routt County at Stagecoach and in other unincorporated areas. We pull the roofing permit, schedule the inspections, and send you the paperwork.</p><p>Stagecoach has property owner covenants, so if your home is there, check the rules on roof material and color before ordering. We put together the HOA submittal with product data and samples and time it so approval is in hand before the permit is issued.</p>"
+      },
+      {
+        "h2": "Serving Oak Creek from Loveland",
+        "html": "<p>We are based in Loveland, more than three hours from Oak Creek. We bundle inspections, stage materials on site, and keep a crew in the valley through dry-in on full replacements. A <a href=\"/free-roof-estimate\">free estimate</a> covers a new roof or a <a href=\"/services/roof-replacement\">roof replacement</a>; a <a href=\"/services/roof-inspections\">roof inspection</a> carries a fee quoted before we come out. We also work in <a href=\"/roofing/steamboat-springs\">Steamboat Springs</a> to the north and <a href=\"/roofing/yampa\">Yampa</a> to the south.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who issues roofing permits in Oak Creek?",
+        "a": "The Routt County Regional Building Department handles building permits and inspections for Oak Creek and for Stagecoach. Zoning questions go to the Town of Oak Creek inside town limits and to Routt County outside them. We pull the permit and schedule the inspections for you."
+      },
+      {
+        "q": "Can you re-roof an older Oak Creek house?",
+        "a": "Yes. We plan for what an older roof usually hides: multiple layers, board sheathing that needs solid decking, undersized framing, and improvised flashing. Those possibilities are priced in the written estimate, so the number does not move on tear-off day unless something truly unexpected turns up."
+      },
+      {
+        "q": "Do you install metal roofs at Stagecoach?",
+        "a": "Yes. Standing seam metal suits the open, snowy lots around the reservoir. We lay out snow retention from the manufacturer's engineered calculator and prepare the covenant submittal with product data and color samples before the permit is pulled."
+      },
+      {
+        "q": "Is wood shake allowed in Oak Creek?",
+        "a": "Not as a new untreated roof. Routt County requires Class A roofing countywide, and an earlier amendment that named Oak Creek ended untreated wood shingle roofs on new construction and replacements. Class A synthetic shake gives a similar look and meets the rule."
+      }
+    ],
+    "relatedServices": [
+      "roof-replacement",
+      "standing-seam-metal-roofing",
+      "roof-repair",
+      "synthetic-roofing"
+    ]
+  },
+  {
+    "slug": "yampa",
+    "name": "Yampa",
+    "county": "Routt County",
+    "elevationFt": 7878,
+    "lat": 40.1525,
+    "lng": -106.9084,
+    "region": "mountain",
+    "permitAuthority": "Routt County Regional Building Department",
+    "wildfireInterface": true,
+    "h1": "Roofing Company in Yampa, CO",
+    "title": "Yampa CO Roofing Contractor",
+    "description": "Yampa roofing contractor for metal roofs, cold-climate re-roofs, and ranch buildings at nearly 7,900 feet in South Routt County. Free quotes on new roofs.",
+    "keywords": [
+      "yampa co roofing",
+      "yampa colorado roofing contractor",
+      "metal roofing yampa co",
+      "south routt county roofer",
+      "ranch building roofing routt county",
+      "roof replacement yampa colorado"
+    ],
+    "lede": "Yampa is a small ranch town at nearly 7,900 feet where the road into the Flat Tops begins. A roof here is judged by how it handles a long, cold winter.",
+    "summary": "Metal roofing, cold-climate re-roofs, and ranch and shop buildings for Yampa, Phippsburg, and Toponas in South Routt County.",
+    "sections": [
+      {
+        "h2": "The top of the Yampa Valley",
+        "html": "<p>Yampa was incorporated on February 25, 1907, and had 399 residents at the 2020 census. The town sits in Routt County at about 7,878 feet on Colorado 131, about 30 miles south of Steamboat Springs, where the road to the Flat Tops leaves the highway. Its name comes from a Ute word for a root plant that was an important food. Phippsburg and Toponas, the neighboring communities along the highway, are unincorporated.</p><p>This is ranch country, and the buildings show it: houses in town, ranch homes on acreage, and the barns, hay sheds, and shops that go with them. Roofing here covers both kinds of work. On a house, the job is a tight, well-insulated assembly that sheds snow where you want it. On a ranch building, it is usually exposed-fastener metal that needs new screws or new panels.</p>"
+      },
+      {
+        "h2": "Cold-climate roofing at nearly 7,900 feet",
+        "html": "<p>Yampa is close to 1,200 feet higher than downtown Steamboat Springs, and the cold season is long. Three things follow. First, snow load: Routt County assigns design snow loads by location, and we confirm the figure for your site before specifying anything. Second, ice: a long freeze with a warm attic underneath makes ice dams, so we treat air sealing, insulation, and ventilation as part of the roof, and install self-adhered ice and water membrane at eaves and valleys. Third, sun: ultraviolet exposure at this elevation is hard on asphalt and on the washers of exposed fasteners, which is one reason metal with concealed fasteners holds up so well here.</p><p>For most houses we recommend <a href=\"/services/standing-seam-metal-roofing\">standing seam metal</a> with engineered snow retention over doors, walks, and meters. Where budget points to shingles, a Class A, impact-rated fiberglass shingle with a full ice barrier at the eaves is the sound choice. The <a href=\"/blog/mountain-home-roofing-snow-load-ice-dams-8000-feet\">mountain snow load and ice dam guide</a> explains the assembly.</p>"
+      },
+      {
+        "h2": "Ranch buildings",
+        "html": "<p>Barns, shops, and sheds roofed in exposed-fastener panels leak at the fasteners long before the panels wear out. When the metal is sound we replace every screw with a larger-diameter fastener and new washer. When it is thin, rusted, or badly oil-canned, we re-skin with heavier <a href=\"/services/metal-roofing\">metal panels</a>. Routt County exempts from building permits only buildings used solely for agricultural implements, farm products, livestock, or poultry. A workshop, or a building that stores passenger vehicles, RVs, or boats, is not exempt, so it is worth asking the building department before work starts.</p>"
+      },
+      {
+        "h2": "Wildfire rules and hail",
+        "html": "<p>Class A roofing is required across Routt County. The wildland-urban interface sections the county adopted apply in all municipal jurisdictions and add noncombustible gutters and downspouts and vents screened with noncombustible mesh no coarser than a quarter inch. An earlier amendment that named Yampa ended new untreated wood shingle roofs. With national forest and the Flat Tops close by, ember exposure is a real consideration for homes at the edge of town and on ranch parcels. Our <a href=\"/blog/best-roofing-materials-for-wildfire-zones-colorado\">wildfire zone materials guide</a> compares the Class A options. Damaging hail is much less common here than on the Front Range, though summer storms can bring it.</p>"
+      },
+      {
+        "h2": "Permits, HOA rules, and getting a crew to Yampa",
+        "html": "<p>Building permits and inspections for Yampa go through the Routt County Regional Building Department. Zoning questions go to the Town of Yampa inside town limits and to Routt County for Phippsburg, Toponas, and other unincorporated areas. Most properties here are not in an HOA, but if yours has recorded covenants, we check them for roof material and color rules before ordering.</p><p>We are based in Loveland. Yampa is reached from the Front Range by Colorado 131 from the south or through Steamboat Springs from the north, and either way it is a long trip. We bundle inspections and keep a crew in the valley through dry-in on a full replacement. A <a href=\"/free-roof-estimate\">free estimate</a> covers a new roof or a <a href=\"/services/roof-replacement\">roof replacement</a>, and a <a href=\"/services/roof-inspections\">roof inspection</a> carries a fee quoted before we come out. We also work in <a href=\"/roofing/oak-creek\">Oak Creek</a> and <a href=\"/roofing/steamboat-springs\">Steamboat Springs</a>.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who issues roofing permits in Yampa?",
+        "a": "The Routt County Regional Building Department handles building permits and inspections for Yampa. Zoning questions go to the Town of Yampa inside town limits and to Routt County for Phippsburg, Toponas, and other unincorporated areas. We pull the permit and schedule inspections."
+      },
+      {
+        "q": "Does a barn roof near Yampa need a permit?",
+        "a": "It depends on how the building is used. Routt County exempts buildings used solely for agricultural implements, farm products, livestock, or poultry. A workshop, or a building that stores passenger vehicles, RVs, or boats, is not exempt. We check with the building department before work starts."
+      },
+      {
+        "q": "Is metal the right roof for Yampa?",
+        "a": "For most buildings, yes. Concealed-fastener standing seam sheds snow, is Class A, and avoids the exposed washers that break down in high-altitude sun. It needs engineered snow retention over doors, walks, and meters so a sliding load does not land where people are."
+      },
+      {
+        "q": "Do you travel to Yampa from Loveland?",
+        "a": "Yes, for full replacements and ranch building work that justifies mobilizing a crew. We stage materials on site and keep the crew in the valley through dry-in. For a small repair we will tell you plainly whether the trip makes sense."
+      }
+    ],
+    "relatedServices": [
+      "standing-seam-metal-roofing",
+      "metal-roofing",
+      "roof-replacement",
+      "roof-repair"
+    ]
+  },
+  {
+    "slug": "clark",
+    "name": "Clark",
+    "county": "Routt County",
+    "elevationFt": 7260,
+    "lat": 40.7058,
+    "lng": -106.9192,
+    "region": "mountain",
+    "permitAuthority": "Routt County Regional Building Department (Clark is unincorporated)",
+    "wildfireInterface": true,
+    "h1": "Roofing Company in Clark, CO",
+    "title": "Clark CO Roofing Contractor",
+    "description": "Clark and North Routt roofing contractor for standing seam metal, snow retention, and Class A cabin re-roofs up the Elk River. Free quotes on new roofs.",
+    "keywords": [
+      "clark co roofing",
+      "north routt roofing contractor",
+      "steamboat lake cabin roofing",
+      "hahns peak roofing",
+      "metal roofing clark colorado",
+      "snow retention north routt"
+    ],
+    "lede": "Clark and North Routt sit in forest and deep snow up the Elk River from Steamboat Springs. A roof here is a snow structure first and a fire defense second.",
+    "summary": "Standing seam metal, engineered snow retention, and Class A cabin and home re-roofs for Clark, Steamboat Lake, and Hahns Peak.",
+    "sections": [
+      {
+        "h2": "North Routt: cabins, ranches, and forest",
+        "html": "<p>Clark is an unincorporated community in Routt County at about 7,260 feet, on County Road 129 in the Elk River valley, roughly 19 miles north of Steamboat Springs. Steamboat Lake State Park is about seven miles farther up the road, with Pearl Lake State Park across from it and Hahns Peak Village nearby, and Routt National Forest surrounds the valley.</p><p>The buildings are year-round homes, cabins, guest ranches, and ranch outbuildings, many of them at the end of a long driveway and many of them among trees. That combination sets the priorities. The roof has to carry and shed a great deal of snow, it has to resist embers, and the job has to be planned around access: where a delivery truck can turn around, where a dumpster can sit, and how early in spring the road to the site is open.</p>"
+      },
+      {
+        "h2": "Building a roof for deep snow",
+        "html": "<p>North Routt is known for deep snow, and the roof design starts there. Routt County assigns design snow loads by location, and we confirm the figure for your parcel with the building department before specifying a system. On an older cabin we also look at the framing, because a structure built decades ago was not necessarily sized for the load that applies to it today.</p><p>On a metal roof the snow does not stay put, so where it goes is a design decision. We lay out <a href=\"/services/standing-seam-metal-roofing\">standing seam</a> snow retention from the manufacturer's engineered calculator using the actual load and pitch, and we protect entries, decks, walkways, propane tanks, and meters. Valleys and the uphill sides of chimneys and dormers get full ice and water membrane and wide metal flashing, since drifting and sliding snow concentrate there. Ice dams at the eaves are treated at the cause: air sealing, insulation, and continuous ventilation. The <a href=\"/blog/mountain-home-roofing-snow-load-ice-dams-8000-feet\">snow load and ice dam guide</a> covers the assembly.</p>"
+      },
+      {
+        "h2": "Embers, Class A roofs, and hail",
+        "html": "<p>Homes in the trees are in the wildland-urban interface, and the roof is the largest surface embers land on. Routt County requires Class A roofing countywide, along with noncombustible gutters and downspouts and vents screened with noncombustible, corrosion-resistant mesh with openings of a quarter inch or less. Those rules apply to replacements and repairs as well as new construction. Untreated wood shake is out. Metal, stone-coated steel, and <a href=\"/services/synthetic-roofing\">Class A synthetic shake</a> keep the cabin look without the fuel, and our <a href=\"/blog/best-roofing-materials-for-wildfire-zones-colorado\">wildfire zone materials guide</a> compares them. We also keep roof-to-wall joints and valleys tight and clear of debris traps, since that is where embers and needles collect.</p><p>Hail is not the main threat here the way it is on the Front Range, though summer thunderstorms can produce it. Metal panels and impact-rated shingles both handle the stones this area typically sees.</p>"
+      },
+      {
+        "h2": "Permits, HOA review, and inspections",
+        "html": "<p>Clark has no town building office. Building permits and inspections go through the Routt County Regional Building Department, and planning questions go to Routt County. We pull the roofing permit and schedule the inspections.</p><p>Several subdivisions near Steamboat Lake and along the Elk River have HOA or covenant rules on roof material and color. If your property is in one, we prepare the submittal with product data and color samples so approval is in hand before the permit is issued. For owners who are away most of the year, every inspection comes back as a photo report and we send completion photos when the roof is done.</p>"
+      },
+      {
+        "h2": "Serving Clark from Loveland",
+        "html": "<p>We are based in Loveland, and Clark is past Steamboat Springs, so this is a mobilized job: materials delivered to the site and a crew that stays in the valley through dry-in. The working season is roughly May through October and shorter at the top of the valley, so replacements should be scheduled in winter for the following summer. A <a href=\"/free-roof-estimate\">free estimate</a> covers a new roof or a <a href=\"/services/roof-replacement\">roof replacement</a>; a <a href=\"/services/roof-inspections\">roof inspection</a> carries a fee quoted before we come out. See also our <a href=\"/roofing/steamboat-springs\">Steamboat Springs</a> page.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who issues roofing permits in Clark?",
+        "a": "The Routt County Regional Building Department. Clark is unincorporated, so there is no town office, and planning questions go to Routt County. We pull the permit, schedule the inspections, and send you copies of the paperwork."
+      },
+      {
+        "q": "Do you work near Steamboat Lake and Hahns Peak?",
+        "a": "Yes. We take roofing projects up County Road 129 through Clark to the Steamboat Lake and Hahns Peak area. We plan deliveries and crew access around when the road to your site is open and dry."
+      },
+      {
+        "q": "What roof is best for a cabin in the trees?",
+        "a": "A Class A roof with nothing for embers to catch on. Standing seam metal is the usual choice for snow and fire together. Class A synthetic shake keeps a traditional cabin look. Either way we add screened vents and noncombustible gutters, which Routt County requires."
+      },
+      {
+        "q": "Can you replace my roof while I am away?",
+        "a": "Yes. Many North Routt owners are not on site. We send photo reports from each inspection, a written itemized estimate, progress photos during the work, and completion photos, and we coordinate access with whoever looks after the property."
+      }
+    ],
+    "relatedServices": [
+      "standing-seam-metal-roofing",
+      "synthetic-roofing",
+      "roof-replacement",
+      "roof-inspections"
+    ]
+  },
+  {
+    "slug": "craig",
+    "name": "Craig",
+    "county": "Moffat County",
+    "elevationFt": 6198,
+    "lat": 40.5152,
+    "lng": -107.5464,
+    "region": "mountain",
+    "permitAuthority": "Regional Building Department (Moffat County and City of Craig), Craig City Hall",
+    "wildfireInterface": false,
+    "h1": "Roofing Company in Craig, CO",
+    "title": "Craig CO Roofing Contractor",
+    "description": "Craig roofing contractor for roof replacement, metal roofing, commercial flat roofs, and ranch buildings in Moffat County. Free quotes on new roofs.",
+    "keywords": [
+      "craig co roofing",
+      "craig colorado roofing contractor",
+      "roof replacement craig co",
+      "metal roofing craig colorado",
+      "moffat county roofer",
+      "commercial roofing craig co"
+    ],
+    "lede": "Craig is the Moffat County seat and the largest town in northwest Colorado. Its roofs are mostly on year-round homes, commercial buildings, and ranch shops.",
+    "summary": "Roof replacement, metal roofing, commercial low-slope roofs, and ranch buildings for Craig and Moffat County.",
+    "sections": [
+      {
+        "h2": "Craig roofs: homes, storefronts, and shops",
+        "html": "<p>Craig is the Moffat County seat, at about 6,198 feet where US 40 meets Colorado 13, roughly 42 miles west of Steamboat Springs. It was incorporated in 1908 and had 9,060 residents at the 2020 census. The town grew quickly in the 1970s and early 1980s, when a large power plant and several coal mines were built nearby.</p><p>Craig is a working town of primary homes, so the roofing here is practical. Asphalt shingle roofs wear out and need <a href=\"/services/roof-replacement\">replacement</a>. Commercial buildings carry low-slope membrane roofs that need repair, re-covering, or a coating. Ranch and acreage properties around town have shops, barns, and equipment buildings roofed in exposed-fastener metal. We handle all three, and we tell you which roofs can be repaired and which are past it.</p>"
+      },
+      {
+        "h2": "Sun, cold, wind, and snow in the Yampa Valley",
+        "html": "<p>Craig sits in open country, lower and drier than Steamboat Springs. Winters are cold and the sun is strong at this elevation year-round. That combination is hard on asphalt: shingles lose granules and turn brittle, and sealant strips that have aged do not hold in wind. When we replace a shingle roof here we use starter strip at eaves and rakes, six nails per shingle, and a shingle rated for high wind, and we install ice and water membrane at eaves and valleys because snow and freeze-thaw cycles still produce ice at the roof edge.</p><p><a href=\"/services/metal-roofing\">Metal roofing</a> is a strong fit for the climate. It handles sun and temperature swings, sheds snow, and carries a Class A fire rating. On homes we favor concealed-fastener standing seam. On shops and barns, where exposed-fastener panels are the norm, the lasting repair is replacing every screw and washer, or re-skinning when the panels are thin. For <a href=\"/services/commercial-roofing\">commercial low-slope roofs</a>, we start with a moisture survey so we know whether the existing insulation is dry enough to keep.</p>"
+      },
+      {
+        "h2": "Hail, fire rating, and insurance",
+        "html": "<p>Hail is less frequent in northwest Colorado than on the Front Range, but summer thunderstorms do bring it. If you choose asphalt, a Class 4 impact-rated shingle costs modestly more and many carriers give a premium credit for it; our guide to <a href=\"/blog/class-4-impact-resistant-shingles-colorado-insurance-discounts\">Class 4 shingles and insurance discounts</a> explains how to claim it. After a storm, an <a href=\"/services/roof-inspections\">inspection</a> with slope-by-slope photos tells you whether there is a claim worth filing. By Colorado law we never pay, waive, or rebate a deductible.</p><p>Fiberglass asphalt shingles and metal both carry Class A fire ratings, which is the rating insurers generally look for. If your property is outside town near open rangeland or brush, tell us, and we will specify screened vents and noncombustible gutters along with the roof.</p>"
+      },
+      {
+        "h2": "Permits, inspections, and HOA review in Craig",
+        "html": "<p>Craig and Moffat County share one office. The Regional Building Department combines the city and county building departments and works out of Craig City Hall on West 4th Street, so the same office covers an address in town and one out in the county. Moffat County has adopted the 2018 International Building Code and International Residential Code. We confirm the permit requirement for your re-roof with that office before we schedule, pull the permit, and arrange the inspections.</p><p>For ranch buildings, Moffat County does not require a building permit for agricultural buildings used only to shelter livestock or poultry or to store farm implements and products. A shop or garage is a different matter. If your home is in a subdivision with an HOA or covenants, we check the rules on roof color and material and prepare the submittal.</p>"
+      },
+      {
+        "h2": "Serving Craig from Loveland",
+        "html": "<p>We are based in Loveland, and Craig is the far end of our service area: across the mountains and down the Yampa Valley on US 40, about four hours each way. We take work here that justifies mobilizing a crew, deliver materials to the site, and keep the crew in the valley through dry-in. A <a href=\"/free-roof-estimate\">free estimate</a> covers a new roof or a roof replacement, and a roof inspection carries a fee quoted before we come out. We also work in <a href=\"/roofing/hayden\">Hayden</a> and <a href=\"/roofing/steamboat-springs\">Steamboat Springs</a>.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who issues roofing permits in Craig?",
+        "a": "The Regional Building Department, which combines the City of Craig and Moffat County building departments and works out of Craig City Hall. It covers addresses in town and in the county. We confirm the permit requirement for your re-roof, pull the permit, and schedule inspections."
+      },
+      {
+        "q": "Is a metal roof worth it in Craig?",
+        "a": "Often, yes. Metal handles strong sun, cold, and temperature swings better than asphalt, sheds snow, and carries a Class A fire rating. It costs more up front and typically lasts far longer. We price both in writing so you can compare."
+      },
+      {
+        "q": "Does a barn or shop roof in Moffat County need a permit?",
+        "a": "Moffat County does not require a building permit for agricultural buildings used only to shelter livestock or poultry or to store farm implements and products. Shops, garages, and other buildings do need one. We check with the Regional Building Department before starting."
+      },
+      {
+        "q": "Do you really travel to Craig from Loveland?",
+        "a": "Yes, for full replacements, commercial roofs, and ranch building work that justifies mobilizing a crew. We stage materials on site and keep the crew in the valley through dry-in. For a single small repair we will tell you plainly whether the trip makes sense."
+      }
+    ],
+    "relatedServices": [
+      "roof-replacement",
+      "metal-roofing",
+      "commercial-roofing",
+      "roof-inspections"
+    ]
+  },
+  {
+    "slug": "walden",
+    "name": "Walden",
+    "county": "Jackson County",
+    "elevationFt": 8098,
+    "lat": 40.7317,
+    "lng": -106.2836,
+    "region": "mountain",
+    "permitAuthority": "Town of Walden Building Department (in town); Jackson County (outside town)",
+    "wildfireInterface": false,
+    "h1": "Roofing Company in Walden, CO",
+    "title": "Walden CO Roofing Contractor",
+    "description": "Walden roofing contractor for wind-rated metal roofs, cold-climate re-roofs, and ranch buildings in North Park at 8,098 feet. Free quotes on new roofs.",
+    "keywords": [
+      "walden co roofing",
+      "walden colorado roofing contractor",
+      "north park roofing",
+      "jackson county colorado roofer",
+      "metal roofing walden co",
+      "ranch building roofing north park"
+    ],
+    "lede": "Walden sits at about 8,100 feet in the middle of North Park, a wide, open valley with nothing to slow the wind. Roofs here are built for cold and for uplift.",
+    "summary": "Wind-rated metal roofing, cold-climate re-roofs, and ranch buildings for Walden and North Park in Jackson County.",
+    "sections": [
+      {
+        "h2": "North Park: open country at 8,098 feet",
+        "html": "<p>Walden is the Jackson County seat and the county's only incorporated town, at 8,098 feet in the center of North Park, the broad valley between the Park Range and the Medicine Bow Mountains. Colorado 14 and Colorado 125 meet in town. Walden was incorporated in 1890 and had 606 residents at the 2020 census. Colorado 14 is also the road from Fort Collins over Cameron Pass, which makes Walden the closest of the high-country towns we serve north of Interstate 70 and west of the Divide.</p><p>This is ranch country. The roofing work is on houses in town, ranch homes, and the barns, shops, and hay sheds that go with them. Much of that is metal, and on agricultural buildings it is exposed-fastener panel that eventually leaks at the screws.</p>"
+      },
+      {
+        "h2": "Wind first, then cold and snow",
+        "html": "<p>An open valley floor at this elevation means sustained wind. Wind works on a roof at the edges: eaves, rakes, ridges, and corners take the highest uplift. On shingle roofs we use starter strip at eaves and rakes, six nails per shingle, and shingles rated for high wind. On metal we tighten clip and fastener spacing at edges and corners to the manufacturer's uplift tables, and we use mechanically seamed standing seam where exposure calls for it. Trim and flashing are fastened on the same schedule, since a loose rake trim is often where a failure starts.</p><p>Snow matters too. Jackson County publishes design snow loads by locality and lists 52 pounds per square foot for Walden, with different values elsewhere in the county. Wind moves that snow around, so drifts form behind ridges, dormers, and taller walls, and those spots get full ice and water membrane and wide metal flashing. Long cold spells make ice at the eaves wherever an attic leaks heat, and the fix is air sealing, insulation, and ventilation. Our <a href=\"/blog/mountain-home-roofing-snow-load-ice-dams-8000-feet\">snow load and ice dam guide</a> explains the assembly.</p>"
+      },
+      {
+        "h2": "Ranch buildings, hail, and fire rating",
+        "html": "<p>On barns and shops, we replace failed fasteners with larger-diameter screws and new washers when the panels are sound, and re-skin with heavier <a href=\"/services/metal-roofing\">metal panels</a> when they are not. Ultraviolet exposure at 8,000 feet is hard on washers and on asphalt alike, which is one more reason concealed-fastener <a href=\"/services/standing-seam-metal-roofing\">standing seam</a> is a good investment on a house.</p><p>Hail is far less common in North Park than on the Front Range, though summer storms can produce it. Metal and fiberglass asphalt shingles both carry Class A fire ratings. If your place borders timber at the edge of the park, we add screened vents and noncombustible gutters to the scope.</p>"
+      },
+      {
+        "h2": "Permits, inspections, and HOA rules in Walden",
+        "html": "<p>Inside town limits, the Town of Walden has its own building department and building inspector, and inspections are scheduled by phone at least 24 hours ahead. Outside town, building permits go through Jackson County, whose building permit application and fee schedule are posted by the county. We confirm which office covers your address and whether your re-roof needs a permit, then handle the application and inspections.</p><p>Few properties in North Park are in an HOA. If yours has recorded covenants, we check them for roof material and color rules before ordering.</p>"
+      },
+      {
+        "h2": "Serving Walden from Loveland",
+        "html": "<p>We are based in Loveland. Walden is about 100 miles up Colorado 14 from Fort Collins, through the Poudre Canyon and over Cameron Pass. That is a mountain drive, and the pass sets the schedule in winter, so we bundle inspections, deliver materials to the site, and keep a crew in town through dry-in. The season is short at this elevation, roughly late May into October, so plan a replacement in winter for the following summer. A <a href=\"/free-roof-estimate\">free estimate</a> covers a new roof or a <a href=\"/services/roof-replacement\">roof replacement</a>, and a <a href=\"/services/roof-inspections\">roof inspection</a> carries a fee quoted before we come out. We also work in <a href=\"/roofing/red-feather-lakes\">Red Feather Lakes</a> and <a href=\"/roofing/steamboat-springs\">Steamboat Springs</a>.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who issues roofing permits in Walden?",
+        "a": "Inside town limits, the Town of Walden has its own building department and building inspector. Outside town, permits go through Jackson County. We confirm which office covers your address and whether your re-roof needs a permit, then handle the application and inspections."
+      },
+      {
+        "q": "What snow load applies in Walden?",
+        "a": "Jackson County publishes design snow loads by locality and lists 52 pounds per square foot for Walden. Other parts of the county have their own values. We design snow retention and check framing against the figure for your site."
+      },
+      {
+        "q": "How do you keep a roof on in North Park wind?",
+        "a": "By building the edges for uplift. That means starter strip and six nails per shingle on asphalt, and tighter clip and fastener spacing at eaves, rakes, ridges, and corners on metal, following the manufacturer's uplift tables. Mechanically seamed standing seam is the strongest option."
+      },
+      {
+        "q": "Do you travel to Walden from Loveland?",
+        "a": "Yes. Walden is about 100 miles up Colorado 14 from Fort Collins. We take full replacements and ranch building work, deliver materials to the site, and keep a crew in town through dry-in. For a small repair we will say plainly whether the trip makes sense."
+      }
+    ],
+    "relatedServices": [
+      "standing-seam-metal-roofing",
+      "metal-roofing",
+      "roof-replacement",
+      "roof-repair"
+    ]
+  },
+  {
+    "slug": "kremmling",
+    "name": "Kremmling",
+    "county": "Grand County",
+    "elevationFt": 7399,
+    "lat": 40.0589,
+    "lng": -106.3889,
+    "region": "mountain",
+    "permitAuthority": "Town of Kremmling with Grand County Community Development (inspections)",
+    "wildfireInterface": true,
+    "h1": "Roofing Company in Kremmling, CO",
+    "title": "Kremmling Roofing Contractor",
+    "description": "Kremmling roofing contractor for Class A metal roofs, cold-climate re-roofs, and ranch buildings in west Grand County. Free quotes on new roofs.",
+    "keywords": [
+      "kremmling roofing",
+      "kremmling co roofing contractor",
+      "roof replacement kremmling colorado",
+      "metal roofing kremmling co",
+      "grand county roofer",
+      "ranch building roofing kremmling"
+    ],
+    "lede": "Kremmling is a ranching town on the upper Colorado River where US 40 meets Colorado 9. Its roofs face cold, sun, wind, and the wildfire history of Grand County.",
+    "summary": "Class A metal roofing, cold-climate re-roofs, and ranch and shop buildings for Kremmling and west Grand County.",
+    "sections": [
+      {
+        "h2": "Kremmling: ranch town at the river junction",
+        "html": "<p>Kremmling sits in Grand County between 7,300 and 7,400 feet, on the upper Colorado River near where the Blue River comes in from the south and Muddy Creek from the north. US 40 and Colorado 9 meet in town, which puts Kremmling on the road between the Front Range and Steamboat Springs. It began as a general store in 1881, was incorporated in 1904, saw the railroad arrive in 1906, and had 1,509 residents at the 2020 census.</p><p>Kremmling is a ranching and working town with year-round homes. Roofing here means houses in town, ranch homes on the surrounding ground, and barns, shops, and hay sheds. It is a different market from Winter Park at the other end of the county: fewer condominiums and resort roofs, more primary homes and agricultural buildings.</p>"
+      },
+      {
+        "h2": "Cold, sun, wind, and snow",
+        "html": "<p>The valley around Kremmling is open, cold in winter, and bright all year. Asphalt shingles age faster under strong sun and wide temperature swings, and wind tests every sealant strip. On a shingle replacement we use starter strip at eaves and rakes, six nails per shingle, a high-wind shingle, and ice and water membrane at eaves and valleys. Snow load in Grand County varies with location, so we confirm the design figure for your address before specifying a system or laying out snow retention.</p><p><a href=\"/services/standing-seam-metal-roofing\">Standing seam metal</a> suits the conditions: it sheds snow, shrugs off sun, and carries a Class A rating. We lay out snow retention from the manufacturer's engineered calculator and place it above doors, walks, propane tanks, and meters. On barns and shops with exposed-fastener panels, we replace every screw and washer when the metal is sound and re-skin when it is not. Our <a href=\"/blog/mountain-home-roofing-snow-load-ice-dams-8000-feet\">snow load and ice dam guide</a> covers the cold-roof details.</p>"
+      },
+      {
+        "h2": "Wildfire: Grand County knows the cost",
+        "html": "<p>In October 2020 the East Troublesome Fire started in the Troublesome Creek drainage in Grand County and burned 193,812 acres, destroying hundreds of structures toward Granby and Grand Lake; our <a href=\"/roofing/granby\">Granby page</a> covers that night in more detail. Kremmling was not the town that burned, but it shares the same county, the same wind, and the same sage and timber. We build every roof here as if embers will land on it: a Class A covering or assembly, metal valleys, drip edge covering the sheathing, ember-resistant vents, noncombustible gutters, and no wood shake.</p><p>The 2025 Colorado Wildfire Resiliency Code requires those measures in mapped wildland-urban interface areas statewide and applies when a quarter or more of a roof is replaced. We check whether your parcel is mapped before we write the estimate. The <a href=\"/blog/best-roofing-materials-for-wildfire-zones-colorado\">wildfire zone materials guide</a> compares metal, stone-coated steel, and <a href=\"/services/synthetic-roofing\">Class A synthetic shake</a>. Hail is less common here than east of the Divide, though summer storms do drop it.</p>"
+      },
+      {
+        "h2": "Permits, inspections, and HOA review in Kremmling",
+        "html": "<p>The Town of Kremmling partners with the Grand County Community Development Department for new construction and building inspections, and the Town handles the zoning side of a permit. The Town has adopted the 2015 building and fire codes by ordinance. Properties outside town limits go through Grand County. We confirm what your re-roof needs with the right office, file the application, and schedule the inspections.</p><p>If your home is in a subdivision with an HOA or recorded covenants, we check the rules on roof material, color, and reflectivity and prepare the submittal with product data and samples.</p>"
+      },
+      {
+        "h2": "Serving Kremmling from Loveland",
+        "html": "<p>We are based in Loveland. Kremmling is reached from the Front Range by US 40 over Berthoud Pass or by Colorado 9 north from Silverthorne, and it is on our route to Steamboat Springs. We bundle inspections with other Grand County work, deliver materials to the site, and keep a crew nearby through dry-in. A <a href=\"/free-roof-estimate\">free estimate</a> covers a new roof or a <a href=\"/services/roof-replacement\">roof replacement</a>, and a <a href=\"/services/roof-inspections\">roof inspection</a> carries a fee quoted before we come out. We also work in <a href=\"/roofing/granby\">Granby</a>, <a href=\"/roofing/winter-park\">Winter Park</a>, and <a href=\"/roofing/steamboat-springs\">Steamboat Springs</a>.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who issues roofing permits in Kremmling?",
+        "a": "The Town of Kremmling partners with the Grand County Community Development Department, which handles building permit questions and inspections, while the Town handles zoning. Properties outside town limits go through Grand County. We confirm what your re-roof needs and file the paperwork."
+      },
+      {
+        "q": "Do I need a Class A roof in Kremmling?",
+        "a": "We build one regardless. The 2025 Colorado Wildfire Resiliency Code requires Class A roofing and ember-resistant details in mapped wildland-urban interface areas and applies when a quarter or more of a roof is replaced. We check whether your parcel is mapped before writing the estimate."
+      },
+      {
+        "q": "Do you re-roof barns and shops?",
+        "a": "Yes. Exposed-fastener metal usually fails at the screws first. When the panels are sound, we replace every fastener with a larger screw and new washer. When they are thin or rusted, we re-skin the building with heavier gauge panels."
+      },
+      {
+        "q": "Do you travel to Kremmling from Loveland?",
+        "a": "Yes. Kremmling is on our route to Steamboat Springs and close to our other Grand County work in Granby and Winter Park. We take full replacements and ranch building work, deliver materials to the site, and keep a crew nearby through dry-in."
+      }
+    ],
+    "relatedServices": [
+      "standing-seam-metal-roofing",
+      "metal-roofing",
+      "roof-replacement",
       "roof-inspections"
     ]
   },

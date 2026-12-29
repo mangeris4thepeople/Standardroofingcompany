@@ -53,7 +53,7 @@ Required section coverage, in this order, using these or similar H2s: what the m
 
 ## cities.json
 
-Array of 22 city objects. Route: `/roofing/<slug>`.
+Array of 29 city objects. Route: `/roofing/<slug>`.
 
 ```json
 {

@@ -103,7 +103,7 @@ if (!only || only === 'services') {
 if (!only || only === 'cities') {
   const data = load('cities');
   if (data) {
-    const expected = ['loveland', 'fort-collins', 'greeley', 'windsor', 'berthoud', 'longmont', 'johnstown', 'wellington', 'timnath', 'estes-park', 'nederland', 'winter-park', 'granby', 'grand-lake', 'steamboat-springs', 'breckenridge', 'frisco', 'silverthorne', 'vail', 'red-feather-lakes', 'glen-haven', 'drake'];
+    const expected = ['loveland', 'fort-collins', 'greeley', 'windsor', 'berthoud', 'longmont', 'johnstown', 'wellington', 'timnath', 'estes-park', 'nederland', 'winter-park', 'granby', 'grand-lake', 'steamboat-springs', 'hayden', 'oak-creek', 'yampa', 'clark', 'craig', 'walden', 'kremmling', 'breckenridge', 'frisco', 'silverthorne', 'vail', 'red-feather-lakes', 'glen-haven', 'drake'];
     const slugs = new Set(data.map((c) => c.slug));
     for (const e of expected) if (!slugs.has(e)) bad('cities', e, 'missing city');
     const services = load('services');
