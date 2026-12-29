@@ -2,6 +2,31 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-29 (nightly sprint, day 26 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-29 in Chrome, data to Dec 27):
+- 28 days: 10 clicks, 6.73K impressions, CTR 0.1%, average position 53.8 (baseline 2026-12-04: 4 clicks, 4.08K impressions).
+- 7 days: 0 clicks, 1.86K impressions, average position 48.8.
+- Tier B, 7 day average position (impressions): granby roofing 10.2 (11), impact resistant roof discount form 14.8 (4), grand lake roofing 22.7 (16), winter park roofing 20.8 (5), forensic roof inspection no 7 day row (28 days 26.9). Tier C roofing company 15.2 (56). Brand: GSC 7 days 63.8 on 29 national impressions.
+- Bing live checks (Doug's Chrome, can be personalized): brand 1, granby roofing 2; impact resistant roof discount form, grand lake roofing, forensic roof inspection and winter park roofing not in the top 10.
+- Tier B+: 4 new (emergency roof repair 7 at 32.6, hail damage roof replacement denver 4 at 17.0, affordable roofers near me 4 at 22.0, roof inspection for home sellers 3 at 15.3); 2 average 10 or better over 7 days.
+- Live sitemap crawl (69 URLs): all 200, no title, description, canonical, h1, JSON-LD, link or dash problems.
+
+Changes (rule fix: free quotes are only for a new roof or a replacement)
+Six meta descriptions offered a free estimate or quote next to repair, coatings or claim work. They now end "Free quotes on new roofs." or drop the offer:
+1. Home page (names hail repair and insurance claim roofing).
+2. /services (names coatings, repair and hail damage).
+3. /financing (names repair): "Free quotes on new roofs and replacements."
+4. /services/commercial-roofing (names coatings; flagged on 2026-12-25).
+5. /services/insurance-claim-roofing: offer removed, description ends "explained."
+6. /blog/roof-coatings-for-flat-commercial-roofs-colorado: offer removed, ends "when a coating is the wrong choice" (the page's own section).
+No new factual claims. npm run build and npm run check pass.
+
+Next 3 candidates
+1. Granby (Tier B, 10.2 over 7 days): one step from page one; check the page against Grand County primary sources.
+2. "roofing contractor" 40 at 18.1 and "residential roofing" 27 at 20.5 (28 days): home page h1 and intro.
+3. Remaining descriptions with a general free estimate offer (/about, /reviews, /gallery, /service-areas): confirm they read as new roof or replacement quotes.
+
 ## 2026-12-28 (nightly sprint, day 25 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-28 in Chrome):
