@@ -2,6 +2,28 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-30 (sprint day 27 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-30 in Chrome, data to about Dec 28):
+- 28 days: 10 clicks, 6.83K impressions, CTR 0.1%, average position 53.4 (846 queries).
+- 7 days: 0 clicks, 1.88K impressions, average position 49.4.
+- Tier B, 7 day (28 day): granby roofing 9.1 (12.2), impact resistant roof discount form 14.7 (16.7), grand lake roofing 22.5 (22.0), winter park roofing 21.2 (34.5), forensic roof inspection no 7 day row (26.5).
+- Tier B+ on page one (7 day average 10 or better): 2 of 122.
+- Live sitemap crawl (76 URLs): all 200, no rule breaks found.
+
+Changes
+1. /services/commercial-roofing title "Commercial Roofing Company CO" (was Commercial Roofing Contractor CO) and description opens "Commercial roofing company for Northern Colorado". Evidence (28 days): "commercial roofing companies near me" 35 impressions at 21.9, "commercial roofing near me" 30 at 14.4, "commercial roofing company near me" 21 at 12.6, against "commercial roof contractors near me" 23 at 15.6 and "commercial roofing contractors near me" 15 at 17.3.
+2. /roofing/grand-lake new FAQ on winter access while Trail Ridge Road is closed. Evidence: "grand lake roofing" (Tier B) 62 impressions at 22.0.
+
+Sources for new factual statements
+- Trail Ridge Road (US 34) closed to through travel for the 2026 to 2027 winter on Nov. 13, 2026; typically reopens the last week of May: https://www.nps.gov/romo/learn/news/trail-ridge-road-closes-to-through-travel-for-winter-2026-2027-season.htm
+- US 40 over Berthoud Pass through Granby as the winter route is road geography (US 40 is the highway through Granby, as the Granby page already states).
+
+Next 3 candidates
+1. Granby is at 9.1 (7 days): request indexing and keep internal links pointing at /roofing/granby.
+2. Winter Park: "winter park roofing company" 35 impressions at 23.7.
+3. "frisco roof repair" 18 impressions at 17.8 and "frisco roofer" 18 at 26.1.
+
 ## 2026-12-29 (daytime session with Doug: Steamboat Springs and the mountain towns)
 
 Doug's instruction: every site serves Steamboat Springs and the northern Colorado mountain towns, with a page for Steamboat and each town around it, all indexed on Google and Bing.
