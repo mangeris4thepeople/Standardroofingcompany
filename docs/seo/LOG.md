@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-31 (sprint day 28 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-31 in Chrome):
+- 28 days: 11 clicks, 6.86K impressions, average position 52.9 (851 queries).
+- 7 days: 1 click, 1.91K impressions, average position 49.5.
+- Tier B, 7 day (28 day), then live Bing rank: granby roofing 9.5 (11.7), Bing 2; impact resistant roof discount form 15.0 (16.7), Bing not in top 10; grand lake roofing 22.7 (21.7), Bing not in top 10; winter park roofing 21.7 (34.5), Bing not in top 10; forensic roof inspection no 7 day row (26.5), Bing not in top 10.
+- Tier B+ on page one: 2 of 123. Brand: Google 1, Bing 1.
+- Live sitemap crawl (76 URLs): all 200, no rule breaks.
+
+Changes
+1. /services/tile-roofing: title "Tile Roofing Contractor Colorado" (was "Concrete and Clay Tile Roofing CO"), h1 "Tile Roofing Contractor for Concrete and Clay Tile Roofs". Evidence (28 days): tile roofing 13 impressions at 47.8, concrete tile roofing contractors 10 at 21.0, tile roofing contractor 5 at 15.8, tile roofing colorado 4 at 25.2, tile roof replacement 3 at 14.7, tile roofing company 3 at 22.3, tile roof repair 3 at 19.3.
+2. Tile FAQ "How long does a tile roof last in Colorado, and when does it need replacing?" now says when new tile makes sense (hail cracks across many slopes, or clay that is not ASTM C1167 Grade 1). It restates facts the page already publishes; no new claims, no inspection offer.
+
+Next 3 candidates
+1. Winter Park (7 day 21.7) and Grand Lake (22.7): not on Bing page one; check Bing Webmaster Tools indexing for both.
+2. "residential roofing in the mountains" 6 impressions at 13.2 and "snow load roof repair" 8 at 34.6: the mountain snow load guide.
+3. "roofing company" 191 impressions at 16.0.
+
 ## 2026-12-30 (sprint day 27 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-30 in Chrome, data to about Dec 28):
