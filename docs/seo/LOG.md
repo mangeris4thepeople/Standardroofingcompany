@@ -2,6 +2,23 @@
 
 Newest entry first. One entry per working session.
 
+## 2027-01-01 (sprint day 29 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2027-01-01 in Chrome):
+- 28 days: 10 clicks, 6.91K impressions, average position 52.5 (850 queries).
+- 7 days: 1 click, 1.91K impressions, average position 49.5.
+- Tier B, 7 day average position: granby roofing 10.3; impact resistant roof discount form 15.0; grand lake roofing 17.1; winter park roofing 21.3; forensic roof inspection no 7 day row. Tier C roofing company 14.7.
+- Tier B+ on page one: 3 of 130. 1 new Tier B+ search added (insurance claim roofing contractor, 4 impressions at 25.8).
+- Grand Lake cluster, 28 days: grand lake roofing 62 impressions at 21.4, lake area home roofing 35 at 27.6, lake house roofing grand lake 9 at 25.1.
+
+Changes
+1. /roofing/grand-lake: h1 "Grand Lake Roofing for Lake Homes and Cabins" (was "Roofing Company in Grand Lake, CO"), so the heading carries the exact Tier B search and the lake home wording. The first FAQ is now "What roof is best for a Grand Lake cabin or lake home?" and says which roofs suit the newer lake homes and the log cabins and lake cottages. It restates what the page already publishes (the housing around the lake, standing seam on timber-frame homes, synthetic shake on cabins, snow retention over doors, decks and walkways); no new factual claim, no inspection offer.
+
+Next 3 candidates
+1. Winter Park (7 day 21.3) and Grand Lake: Bing indexing check.
+2. "frisco roof repair" 19 impressions at 17.8 and "frisco roofer" 16 at 26.3.
+3. "metal roofing wellington" 16 at 26.8 and "wellington roofing co" 4 at 28.2 on the Wellington page (title says roof inspection only).
+
 ## 2026-12-31 (sprint day 28 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-31 in Chrome):
