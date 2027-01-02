@@ -2,6 +2,27 @@
 
 Newest entry first. One entry per working session.
 
+## 2027-01-02 (sprint day 30 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2027-01-02 in Chrome):
+- 28 days: 10 clicks, 6.94K impressions, average position 52.1 (847 queries).
+- 7 days: 1 click, 1.92K impressions, average position 48.5.
+- Tier B, 7 day average position: granby roofing 11.3; impact resistant roof discount form 16.0; grand lake roofing 17.7; winter park roofing 20.8; forensic roof inspection no 7 day row. Tier C roofing company 14.3. "standard roofing company" 24 impressions at 49.5 over 7 days (other companies share the name; the live brand checks use the full company name).
+- Tier B+ on page one: 3 of 135. 4 new Tier B+ searches added (roof inspection wellington 64 impressions at 35.0, hail damage roofing company, best rated roofing companies near me, slate roofing contractors).
+- Frisco, 28 days: frisco roof repair 20 impressions at 18.0, frisco roofer 16 at 26.3. Wellington: roof inspection wellington 64 at 35.0, metal roofing wellington 16 at 26.8.
+- Live sitemap crawl (76 URLs): all 200, no rule breaks.
+
+Changes
+1. /roofing/frisco: h1 "Frisco Roof Repair and Roofing Company" (was "Roofing Company in Frisco, CO"), matching the title "Frisco CO Roof Repair and Roofing" and the Frisco repair FAQ already on the page.
+2. /roofing/wellington: description now leads with "Wellington CO roofing company" and names roof inspections with a written photo report, Class 4 and metal roof replacement, and permits handled (all stated in the page summary and body). It no longer reads as inspection only.
+
+Sources: no new factual statements.
+
+Next 3 candidates
+1. Winter Park (20.8) and Grand Lake (17.7): Bing Webmaster Tools indexing check.
+2. "roofing company near me" 58 at 13.5 and "roofing companies near me" 42 at 13.9: home page title and description.
+3. "hail damage roof replacement" 33 at 14.2: the hail page title.
+
 ## 2027-01-01 (sprint day 29 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2027-01-01 in Chrome):
